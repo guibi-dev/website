@@ -44,7 +44,7 @@ function PullRequestListSkeleton() {
 }
 
 async function PullRequestListData({ repo }: { repo: string }) {
-    const prs = await fetchPullRequests(repo, "Guibi1");
+    const prs = await fetchPullRequests(repo, "guibi-dev");
 
     if (prs.length === 0) {
         return (

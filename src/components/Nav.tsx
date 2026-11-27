@@ -41,7 +41,7 @@ export default function Nav() {
 
                     <Button variant="ghost" asChild>
                         <Link
-                            href="https://github.com/Guibi1"
+                            href="https://github.com/guibi-dev"
                             title="github account"
                             target="_blank"
                         >
@@ -93,7 +93,7 @@ export default function Nav() {
                         <PopoverClose asChild>
                             <Button variant="secondary" asChild className="mr-auto">
                                 <Link
-                                    href="https://github.com/Guibi1"
+                                    href="https://github.com/guibi-dev"
                                     title="github account"
                                     target="_blank"
                                 >

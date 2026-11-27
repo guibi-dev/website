@@ -86,63 +86,63 @@ const projects: {
     repo: string;
     showPullRequests?: boolean;
 }[] = [
-    {
-        title: "Nylium",
-        description: "A fully featured GUI for Minecraft servers implemented in Rust.",
-        tags: ["Minecraft", "Desktop App", "Rust"],
-        repo: "Guibi1/nylium",
-    },
-    {
-        title: "Waystart",
-        description: "A start menu for Wayland-based window managers.",
-        tags: ["Linux", "Desktop App", "Rust"],
-        repo: "Guibi1/waystart",
-    },
-    {
-        title: "Maki",
-        description:
-            "A Bun-based React-19 metaframework for building typesafe and fast fullstack websites.",
-        tags: ["React", "Server components", "TypeScript"],
-        repo: "Guibi1/maki",
-    },
-    {
-        title: "FireWall",
-        description:
-            "A 2D battle royale game where player written bots compete against each other in a shrinking arena. Used in the 2025 JDIS Games competition.",
-        tags: ["Rust", "Game Server", "React"],
-        repo: "JDIS/jdis-games-2025",
-    },
-    {
-        title: "Pumpkin",
-        description:
-            "A Minecraft server built entirely in Rust, offering a fast, efficient, and customizable experience.",
-        tags: ["Minecraft", "FOSS", "Rust"],
-        repo: "Pumpkin-MC/Pumpkin",
-        showPullRequests: true,
-    },
-    {
-        title: "SvelteKit TypeSafe API",
-        description: "A Vite plugin that adds type safety to SvelteKit's server endpoints.",
-        tags: ["SvelteKit", "TypeScript"],
-        repo: "Guibi1/SvelteKit-TypeSafe-API",
-    },
-    {
-        title: "SherbyRide",
-        description: "A website to facilitate carpool planning between students.",
-        tags: ["Next.js", "Java", "PostgreSQL"],
-        repo: "Guibi1/SherbyRide",
-    },
-    {
-        title: "Univox",
-        description:
-            "A student-only website to share schedules between friends and sell used books.",
-        tags: ["SvelteKit", "PostgreSQL", "S3"],
-        repo: "Guibi1/Univox",
-    },
-    {
-        title: "Guibi.dev",
-        description: "A handmade website to show-off what I've built.",
-        tags: ["Next.js", "TypeScript"],
-        repo: "Guibi1/website",
-    },
-];
+        {
+            title: "Nylium",
+            description: "A fully featured GUI for Minecraft servers implemented in Rust.",
+            tags: ["Minecraft", "Desktop App", "Rust"],
+            repo: "guibi-dev/nylium",
+        },
+        {
+            title: "Waystart",
+            description: "A start menu for Wayland-based window managers.",
+            tags: ["Linux", "Desktop App", "Rust"],
+            repo: "guibi-dev/waystart",
+        },
+        {
+            title: "Maki",
+            description:
+                "A Bun-based React-19 metaframework for building typesafe and fast fullstack websites.",
+            tags: ["React", "Server components", "TypeScript"],
+            repo: "guibi-dev/maki",
+        },
+        {
+            title: "FireWall",
+            description:
+                "A 2D battle royale game where player written bots compete against each other in a shrinking arena. Used in the 2025 JDIS Games competition.",
+            tags: ["Rust", "Game Server", "React"],
+            repo: "JDIS/jdis-games-2025",
+        },
+        {
+            title: "Pumpkin",
+            description:
+                "A Minecraft server built entirely in Rust, offering a fast, efficient, and customizable experience.",
+            tags: ["Minecraft", "FOSS", "Rust"],
+            repo: "Pumpkin-MC/Pumpkin",
+            showPullRequests: true,
+        },
+        {
+            title: "SvelteKit TypeSafe API",
+            description: "A Vite plugin that adds type safety to SvelteKit's server endpoints.",
+            tags: ["SvelteKit", "TypeScript"],
+            repo: "guibi-dev/SvelteKit-TypeSafe-API",
+        },
+        {
+            title: "SherbyRide",
+            description: "A website to facilitate carpool planning between students.",
+            tags: ["Next.js", "Java", "PostgreSQL"],
+            repo: "guibi-dev/SherbyRide",
+        },
+        {
+            title: "Univox",
+            description:
+                "A student-only website to share schedules between friends and sell used books.",
+            tags: ["SvelteKit", "PostgreSQL", "S3"],
+            repo: "guibi-dev/Univox",
+        },
+        {
+            title: "Guibi.dev",
+            description: "A handmade website to show-off what I've built.",
+            tags: ["Next.js", "TypeScript"],
+            repo: "guibi-dev/website",
+        },
+    ];
